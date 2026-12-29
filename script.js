@@ -92,16 +92,16 @@ document.addEventListener("click", (event) => {
 
 const photos = [
   { src: "images/memory-01.jpeg", alt: "A photo booth strip of us making playful poses", caption: "First photobooth together." },
-  { src: "images/memory-02.jpeg", alt: "The two of us walking through a shop together", caption: "random gala" },
-  { src: "images/memory-03.jpeg", alt: "The two of us smiling together behind a laptop", caption: "Smiling together, even during work." },
-  { src: "images/memory-04.jpeg", alt: "The two of us sitting together in school uniforms", caption: "A quiet moment side by side." },
+  { src: "images/memory-02.jpeg", alt: "The two of us walking through a shop together", caption: "Random gala" },
+  { src: "images/memory-03.jpeg", alt: "The two of us smiling together behind a laptop", caption: "Just you showing me your pretty pictures" },
+  { src: "images/memory-04.jpeg", alt: "The two of us sitting together in school uniforms", caption: "Clingy ko talaga sayo eh" },
   { src: "images/memory-05.jpeg", alt: "Walking together beneath a magenta umbrella", caption: "ermmm, hilig mang pic ni Elijah" },
-  { src: "images/memory-06.jpeg", alt: "The two of us dressed up together at a track", caption: "Midterm Performance day" },
-  { src: "images/memory-07.jpeg", alt: "The two of us at an outdoor playground at night", caption: "Enjoy, baby!" },
-  { src: "images/memory-08.jpeg", alt: "The two of us together in red tops in a field", caption: "A sunny day out together." },
-  { src: "images/memory-09.jpeg", alt: "A playful outdoor selfie together", caption: "A silly selfie." },
-  { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "Keeping this little memory close." },
-  { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "A little snapshot of us." },
+  { src: "images/memory-06.jpeg", alt: "The two of us dressed up together at a track", caption: "Oh, Aking Binibini" },
+  { src: "images/memory-07.jpeg", alt: "The two of us at an outdoor playground at night", caption: "We look so cute here" },
+  { src: "images/memory-08.jpeg", alt: "The two of us together in red tops in a field", caption: "You look so pretty here, Ky☺️" },
+  { src: "images/memory-09.jpeg", alt: "A playful outdoor selfie together", caption: "Our silly selfie." },
+  { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "You look so cute here" },
+  { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "Keeping this little memory close." },
   { src: "images/memory-12.jpeg", alt: "Another outdoor photo together", caption: "One of my favorite." },
 ];
 let photoOrder = [...photos];

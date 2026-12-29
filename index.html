@@ -70,6 +70,7 @@
       </div>
       <div class="gift-grid">
         <button class="gift-card gift-photo" data-go="photos">
+          <img class="gift-edge-art" src="images/purple_camera.png" alt="" aria-hidden="true">
           <span class="gift-illustration" aria-hidden="true">
             <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="5" y="7" width="38" height="34" rx="5" stroke="currentColor" stroke-width="2.5"/>
@@ -82,18 +83,21 @@
           <span class="gift-arrow" aria-hidden="true">↗</span>
         </button>
         <button class="gift-card gift-music" data-go="music">
+          <img class="gift-edge-art" src="images/purple_headphones.png" alt="" aria-hidden="true">
           <span class="gift-illustration" aria-hidden="true">♫</span>
           <span class="gift-name">A little music</span>
           <span class="gift-detail">Click this first for better experience</span>
           <span class="gift-arrow" aria-hidden="true">↗</span>
         </button>
         <button class="gift-card gift-letter" data-go="letter">
+          <img class="gift-edge-art" src="images/purple-tulips.png" alt="" aria-hidden="true">
           <span class="gift-illustration" aria-hidden="true">✉</span>
           <span class="gift-name">A little note</span>
           <span class="gift-detail">something from my heart</span>
           <span class="gift-arrow" aria-hidden="true">↗</span>
         </button>
         <button class="gift-card gift-question" data-go="ask">
+          <img class="gift-edge-art" src="images/purple_bow.png" alt="" aria-hidden="true">
           <span class="gift-illustration" aria-hidden="true">♡</span>
           <span class="gift-name">One question</span>
           <span class="gift-detail">for our year ahead</span>
@@ -148,7 +152,8 @@
               <h2 id="letter-title">Happy New Year,<br><em>Ky!</em></h2>
             </div>
             <div class="letter-art">
-              <img src="images/loopy-note-smile.png" alt="Loopy smiling">
+              <img class="letter-bouquet" src="images/tulip_bouquet.png" alt="Purple tulip bouquet">
+              <img class="letter-loopy" src="images/loopy-note-smile.png" alt="Loopy smiling">
             </div>
           </div>
           <p class="letter-salutation">Hello, bb, baby, love, mahal, Ky!</p>
@@ -161,12 +166,20 @@
             <p class="signature">-rai</p>
             <img class="letter-signoff-art" src="images/loopy-note-rose.png" alt="Loopy holding a red flower">
           </div>
+          <img class="letter-edge-tulips" src="images/purple-tulips.png" alt="" aria-hidden="true">
         </article>
       </div>
       <button class="button button-outline" data-go="gifts">← Back to your gifts</button>
     </section>
 
     <section id="ask" class="screen proposal-screen" aria-labelledby="ask-title" aria-hidden="true">
+      <div class="proposal-doodles" aria-hidden="true">
+        <span class="proposal-doodle proposal-doodle--heart">♡</span>
+        <span class="proposal-doodle proposal-doodle--sparkle">✦</span>
+        <span class="proposal-doodle proposal-doodle--flower">✿</span>
+        <span class="proposal-doodle proposal-doodle--twinkle">✧</span>
+        <span class="proposal-doodle proposal-doodle--heart-small">♡</span>
+      </div>
       <div class="proposal-art">
         <img src="images/loopy-heart.png" alt="Loopy offering a heart" class="proposal-bear">
       </div>
@@ -181,7 +194,13 @@
       </div>
     </section>
 
-    <section id="yes" class="screen ending-screen" aria-labelledby="yes-title" aria-hidden="true">
+    <section id="yes" class="screen ending-screen celebration-screen" aria-labelledby="yes-title" aria-hidden="true">
+      <div class="celebration-doodles" aria-hidden="true">
+        <span class="celebration-doodle celebration-doodle--heart-left">♡</span>
+        <span class="celebration-doodle celebration-doodle--sparkle-left">✦</span>
+        <span class="celebration-doodle celebration-doodle--heart-right">♡</span>
+        <span class="celebration-doodle celebration-doodle--sparkle-right">✧</span>
+      </div>
       <div class="ending-art ending-art-portrait"><img src="images/loopy-heart-hd.png" alt="Loopy making a heart with her hands"></div>
       <h2 id="yes-title">Yay! Here's to<br><em>another year together, Ky!</em></h2>
       <button class="button button-outline" data-go="new-letter">Click Me!</button>
