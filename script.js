@@ -97,7 +97,7 @@ const photos = [
   { src: "images/memory-04.jpeg", alt: "The two of us sitting together in school uniforms", caption: "A quiet moment side by side." },
   { src: "images/memory-05.jpeg", alt: "Walking together beneath a magenta umbrella", caption: "ermmm, hilig mang pic ni Elijah" },
   { src: "images/memory-06.jpeg", alt: "The two of us dressed up together at a track", caption: "Midterm Performance day" },
-  { src: "images/memory-07.jpeg", alt: "The two of us at an outdoor playground at night", caption: "One more evening adventure." },
+  { src: "images/memory-07.jpeg", alt: "The two of us at an outdoor playground at night", caption: "Enjoy, baby!" },
   { src: "images/memory-08.jpeg", alt: "The two of us together in red tops in a field", caption: "A sunny day out together." },
   { src: "images/memory-09.jpeg", alt: "A playful outdoor selfie together", caption: "A silly selfie." },
   { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "Keeping this little memory close." },
