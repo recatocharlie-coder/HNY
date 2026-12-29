@@ -116,6 +116,9 @@ const photos = [
   { src: "images/memory-14.jpeg", alt: "The two of us looking up at a brightly lit Christmas tree", caption: "December with you" },
   { src: "images/memory-15.jpeg", alt: "The two of us walking under a purple umbrella on a rainy day", caption: "You are safe with me" },
   { src: "images/memory-16.jpeg", alt: "The two of us leaning close together while working at laptops", caption: "Clingy mo dito bff" },
+  { src: "images/memory-17.jpeg", alt: "The two of us sitting together beneath colorful flags", caption: "Ikaw talaga ang pahinga ko" },
+  { src: "images/memory-18.jpeg", alt: "The two of us sharing a meal at a restaurant", caption: "'Wag mo ako suntok, mama ha" },
+  { src: "images/memory-19.jpeg", alt: "A woman looking at a smiling person on her phone during a video call", caption: "You showing me your picture before mag exam sa DSA" },
 ];
 let photoOrder = [...photos];
 let photoIndex = 0;
