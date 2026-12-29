@@ -6,7 +6,7 @@ const recordToggle = document.querySelector("#record-toggle");
 const record = document.querySelector("#record");
 const musicStatus = document.querySelector("#music-status");
 const spotifyTrackUri = "spotify:track:2LlOeW5rVcvl3QcPNPcDus";
-const screenOrder = ["start", "resist", "gate", "gifts", "photos", "music", "letter", "ask", "yes", "no"];
+const screenOrder = ["start", "resist", "gate", "gifts", "photos", "music", "letter", "ask", "yes", "no", "new-letter"];
 let spotifyApiPromise;
 let spotifyControllerPromise;
 let spotifyController;
@@ -79,9 +79,9 @@ function showScreen(id) {
   progress.style.width = `${Math.max(1, step + 1) / screenOrder.length * 100}%`;
   nextScreen.querySelector("h1, h2")?.focus({ preventScroll: true });
 
-  if (id !== "music") {
-    playbackIntentId += 1;
-    spotifyController?.pause();
+  if (id === "photos") {
+    shufflePhotos();
+    showPhoto(0);
   }
 }
 
@@ -91,20 +91,94 @@ document.addEventListener("click", (event) => {
 });
 
 const photos = [
-  { src: "images/loopy-girl.jpg", alt: "Loopy with a pink bow", caption: "A little bow, a big mood." },
-  { src: "images/loopy-cheer.jpg", alt: "Loopy smiling sweetly", caption: "Saving this smile for a rainy day." },
-  { src: "images/loopy-surprised.jpg", alt: "Loopy making a surprised face", caption: "The face I make when you say you love me." },
+  { src: "images/memory-01.jpeg", alt: "A photo booth strip of us making playful poses", caption: "First photobooth together." },
+  { src: "images/memory-02.jpeg", alt: "The two of us walking through a shop together", caption: "random gala" },
+  { src: "images/memory-03.jpeg", alt: "The two of us smiling together behind a laptop", caption: "Smiling together, even during work." },
+  { src: "images/memory-04.jpeg", alt: "The two of us sitting together in school uniforms", caption: "A quiet moment side by side." },
+  { src: "images/memory-05.jpeg", alt: "Walking together beneath a magenta umbrella", caption: "ermmm, hilig mang pic ni Elijah" },
+  { src: "images/memory-06.jpeg", alt: "The two of us dressed up together at a track", caption: "Midterm Performance day" },
+  { src: "images/memory-07.jpeg", alt: "The two of us at an outdoor playground at night", caption: "One more evening adventure." },
+  { src: "images/memory-08.jpeg", alt: "The two of us together in red tops in a field", caption: "A sunny day out together." },
+  { src: "images/memory-09.jpeg", alt: "A playful outdoor selfie together", caption: "A silly selfie." },
+  { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "Keeping this little memory close." },
+  { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "A little snapshot of us." },
+  { src: "images/memory-12.jpeg", alt: "Another outdoor photo together", caption: "One of my favorite." },
 ];
+let photoOrder = [...photos];
 let photoIndex = 0;
 const albumImage = document.querySelector("#album-image");
+const photoDecorationContainer = document.querySelector("#photo-decorations");
+const photoDecorations = [
+  "images/sticker-loopy-bee.png",
+  "images/sticker-loopy-teddy.png",
+  "images/sticker-snoopy-bow.png",
+  "images/sticker-snoopy-tulips.png",
+  "images/sticker-snoopy-cool.png",
+  "images/sticker-snoopy-shark.png",
+  "images/loopy-resist.png",
+  "images/loopy-hi.png",
+  "images/sticker-loopy-calm.png",
+  "images/sticker-loopy-heart.png",
+  "images/sticker-loopy-bow.png",
+  "images/loopy-note-rose.png",
+  "images/sticker-loopy-shy.png",
+  "images/loopy-note-smile.png",
+];
+const decorationPositions = ["top-left", "top-right", "middle-left", "middle-right", "bottom-left", "bottom-right"];
+let previousDecorationLayout = "";
+
+function shuffled(items) {
+  const result = [...items];
+  for (let index = result.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [result[index], result[swapIndex]] = [result[swapIndex], result[index]];
+  }
+  return result;
+}
+
+function shufflePhotos() {
+  photoOrder = shuffled(photos);
+}
+
+function showPhotoDecorations() {
+  const count = 2 + Math.floor(Math.random() * 2);
+  const selected = shuffled(photoDecorations).slice(0, count);
+  const positions = shuffled(decorationPositions).slice(0, count);
+  const sizes = ["small", "medium", "large"];
+  const layout = selected.map((src, index) => ({
+    src,
+    position: positions[index],
+    size: sizes[Math.floor(Math.random() * sizes.length)],
+    tilt: `${Math.round(Math.random() * 16 - 8)}deg`,
+  }));
+  let layoutKey = layout.map(({ src, position }) => `${src}:${position}`).sort().join("|");
+
+  if (layoutKey === previousDecorationLayout) {
+    const alternate = photoDecorations.find((src) => !layout.some((decoration) => decoration.src === src));
+    layout[0].src = alternate;
+    layoutKey = layout.map(({ src, position }) => `${src}:${position}`).sort().join("|");
+  }
+  previousDecorationLayout = layoutKey;
+
+  const stickers = layout.map(({ src, position, size, tilt }) => {
+    const sticker = document.createElement("img");
+    sticker.className = `photo-decoration photo-decoration--${position} photo-decoration--${size}`;
+    sticker.src = src;
+    sticker.alt = "";
+    sticker.style.setProperty("--sticker-tilt", tilt);
+    return sticker;
+  });
+  photoDecorationContainer.replaceChildren(...stickers);
+}
 
 function showPhoto(index) {
-  photoIndex = (index + photos.length) % photos.length;
-  const photo = photos[photoIndex];
+  photoIndex = (index + photoOrder.length) % photoOrder.length;
+  const photo = photoOrder[photoIndex];
   albumImage.src = photo.src;
   albumImage.alt = photo.alt;
   document.querySelector("#album-caption").textContent = photo.caption;
-  document.querySelector("#photo-count").textContent = `${String(photoIndex + 1).padStart(2, "0")} / ${String(photos.length).padStart(2, "0")}`;
+  document.querySelector("#photo-count").textContent = `${String(photoIndex + 1).padStart(2, "0")} / ${String(photoOrder.length).padStart(2, "0")}`;
+  showPhotoDecorations();
 }
 
 document.querySelector("#photo-prev").addEventListener("click", () => showPhoto(photoIndex - 1));
@@ -124,7 +198,7 @@ recordToggle.addEventListener("click", async () => {
 
   try {
     const controller = await getSpotifyController();
-    if (intentId !== playbackIntentId || !document.querySelector("#music").classList.contains("active")) return;
+    if (intentId !== playbackIntentId) return;
     controller.togglePlay();
     musicStatus.textContent = "Starting music.";
   } catch (error) {

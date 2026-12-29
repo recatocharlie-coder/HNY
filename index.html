@@ -66,12 +66,18 @@
     <section id="gifts" class="screen gifts-screen" aria-labelledby="gifts-title" aria-hidden="true">
       <div class="section-heading">
         <p class="eyebrow">a little gift for you</p>
-        <h2 id="gifts-title">Pick your <em>favorite</em></h2>
+        <h2 id="gifts-title">A few little <em>surprises</em></h2>
         <p class="supporting">Go on—open any one. (Or all of them.)</p>
       </div>
       <div class="gift-grid">
         <button class="gift-card gift-photo" data-go="photos">
-          <span class="gift-illustration" aria-hidden="true">▧</span>
+          <span class="gift-illustration" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="5" y="7" width="38" height="34" rx="5" stroke="currentColor" stroke-width="2.5"/>
+              <circle cx="16" cy="17" r="3" fill="currentColor"/>
+              <path d="m8 35 11-11 7 7 6-6 8 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
           <span class="gift-name">Little moments</span>
           <span class="gift-detail">a Loopy photo album</span>
           <span class="gift-arrow" aria-hidden="true">↗</span>
@@ -98,18 +104,23 @@
 
     <section id="photos" class="screen detail-screen" aria-labelledby="photos-title" aria-hidden="true">
       <div class="section-heading">
-        <p class="eyebrow">the tiniest album</p>
-        <h2 id="photos-title">Loopy's little <em>moments</em></h2>
+        <p class="eyebrow">a little album of us</p>
+        <h2 id="photos-title">Our little <em>moments</em></h2>
       </div>
-      <div class="album">
-        <button class="round-control" id="photo-prev" aria-label="Previous photo">←</button>
-        <figure class="photo-frame">
-          <img id="album-image" src="images/loopy-girl.jpg" alt="Loopy with a pink bow">
-          <figcaption id="album-caption">A little bow, a big mood.</figcaption>
-        </figure>
-        <button class="round-control" id="photo-next" aria-label="Next photo">→</button>
+      <div class="album-stage">
+        <div class="album">
+          <button class="round-control" id="photo-prev" aria-label="Previous photo">←</button>
+          <figure class="photo-frame">
+            <div class="photo-image-wrap">
+              <div class="photo-decorations" id="photo-decorations" aria-hidden="true"></div>
+              <img id="album-image" src="images/memory-01.jpeg" alt="A photo booth strip of us making playful poses">
+            </div>
+            <figcaption id="album-caption">A whole strip of silly little moments.</figcaption>
+          </figure>
+          <button class="round-control" id="photo-next" aria-label="Next photo">→</button>
+        </div>
       </div>
-      <p class="photo-count" id="photo-count">01 / 03</p>
+      <p class="photo-count" id="photo-count">01 / 12</p>
       <button class="button button-outline" data-go="gifts">← Back to your gifts</button>
     </section>
 
@@ -141,7 +152,7 @@
             </div>
           </div>
           <p class="letter-salutation">Hello, bb, baby, love, mahal, Ky!</p>
-          <p><strong>Firstly,</strong> I want to say thank you for coming into my life. Thank you for actually making me smile, for being always there for me, for always understanding me, for being patient with me, for not leaving me behind and for caring me. Sorry na if I can be annoying sometimes HAHAHA I want. Thank you as well for being my comfort person, even though I may not be that expressive. Without realizing it, you've supported me through some difficult moments. You've supported me through my rants and hardships without disparaging my emotions. I know I don't always say it enough, but I notice all the things you do, and I appreciate every single one of them. I appreciate all of your love and support. I could whine to you about anything, even corny pa, and you would never judge me.</p>
+          <p><strong>Firstly,</strong> I want to say thank you for coming into my life. Thank you for actually making me smile, for being always there for me, for always understanding me, for being patient with me, for not leaving me behind and for caring me. Sorry na if I can be annoying sometimes HAHAHA I want to thank you as well for being my comfort person, even though I may not be that expressive. Without realizing it, you've supported me through some difficult moments. You've supported me through my rants and hardships without disparaging my emotions. I know I don't always say it enough, but I notice all the things you do, and I appreciate every single one of them. I appreciate all of your love and support. I could whine to you about anything, even corny pa, and you would never judge me.</p>
           <p><strong>Secondly,</strong> I love how you make me feel. Like titignan lang kita, and I can feel as if peace instantly revolves around me na. The way you handle things feels like the softest and most genuine thing ever, no matter the rush, or panic. Even your smile makes me feel so safe and secure. I don't even have the words to describe how I feel when I'm around you. I hope you don't hesitate to call me when things feels too heavy and hard, you can always come to me, Ky. You are someone i will always make time for. No matter how busy life gets. I will always show up for you, because you are that important to me.</p>
           <p><strong>Thirdly,</strong> I'm proud of you. For winning silent battles that no one knows about, for choosing to keep going even when everything feels heavy. I'm proud of you for being strong when all you wanted to do was to be weak, cry, and be babied. I'm proud of you for smiling through pain, for being kind even if the world isn't, and for doing your best even no one notices (I do). I'm proud of you for being a good person, for doing a good job, and for not giving up. I'm so proud of you, Ky!!</p>
           <p><strong>Lastly,</strong> I just want to remind you that you are worth it, enough, special, and you deserve to be genuinely loved. I hope you never forget how beautiful, kind, pretty, cute, and special you are to me. You deserve the world, and I'll always do my best to make you smile. As long as i'm here, i hope you never have to question wether someone genuinely cares about you. You'll always have a special place in my heart. I want to make more memories with you, share more laughs, overcome every challenge together, and keep building something beautiful with you.</p>
@@ -171,19 +182,45 @@
     </section>
 
     <section id="yes" class="screen ending-screen" aria-labelledby="yes-title" aria-hidden="true">
-      <div class="ending-art"><img src="images/loopy-cheer.jpg" alt="Loopy celebrating with a big smile"></div>
-      <p class="eyebrow">best answer ever</p>
-      <h2 id="yes-title">Yay! Here's to<br><em>another year together.</em></h2>
-      <p class="supporting">May 2027 bring us a hundred little reasons to smile.</p>
-      <button class="button button-dark" data-go="gifts">One more look at your gifts <span aria-hidden="true">♡</span></button>
+      <div class="ending-art ending-art-portrait"><img src="images/loopy-heart-hd.png" alt="Loopy making a heart with her hands"></div>
+      <h2 id="yes-title">Yay! Here's to<br><em>another year together, Ky!</em></h2>
+      <button class="button button-outline" data-go="new-letter">Click Me!</button>
+      <button class="button button-dark ending-gifts-button" data-go="gifts">One more look at your gifts <span aria-hidden="true">♡</span></button>
     </section>
 
     <section id="no" class="screen ending-screen" aria-labelledby="no-title" aria-hidden="true">
-      <div class="ending-art"><img src="images/loopy-surprised.jpg" alt="Loopy is surprised by that answer"></div>
+      <div class="ending-art"><img src="images/loopy-shy-ending.png" alt="Loopy looking shy"></div>
       <p class="eyebrow">loopy says...</p>
       <h2 id="no-title">No worries.<br><em>Think it over?</em></h2>
-      <p class="supporting">A new year is better with you in it. No pressure, just lots of love.</p>
+      <p class="supporting">A new year is better with you in it. No pressure, Ky. Take your time!</p>
       <button class="button button-dark" data-go="ask">Okay, my answer is yes <span aria-hidden="true">♡</span></button>
+    </section>
+
+    <section id="new-letter" class="screen detail-screen letter-screen new-year-letter-screen" aria-labelledby="new-letter-title" aria-hidden="true">
+      <p class="eyebrow">a little wish for your new year</p>
+      <div class="letter-layout">
+        <article class="letter-paper">
+          <div class="letter-heading">
+            <div class="letter-heading-copy">
+              <h2 id="new-letter-title">A little wish for your<br><em>new year</em></h2>
+            </div>
+            <div class="letter-art">
+              <img src="images/loopy-fries.png" alt="Loopy wearing a chick hat and holding fries">
+            </div>
+          </div>
+          <p class="letter-salutation">Happy New Year, Ky!!</p>
+          <p>I hope this year brings you endless happiness, peace, love, and beautiful memories. May you and your family always stay healthy, safe, and surrounded by genuine happiness.</p>
+          <p>I hope you achieve everything you've been working towards, get closer to your dreams, and experience all the beautiful things that life has to offer.</p>
+          <p>This year, I hope you learn to be kinder to yourself. Don't overthink everything, don't let temporary problems steal your happiness, and never put too much pressure on yourself. You're allowed to make mistakes, have bad days, feel emotional, and take breaks whenever you need them. Not everything has to be figured out immediately.</p>
+          <p>Keep being genuine, caring, and kind. Always remember na i'm always here, supporting you, always here by your side, and will never leave you.</p>
+          <p>Happy New Year once again, Ky!!!💗💗</p>
+          <div class="letter-signoff">
+            <p class="signature">-rai</p>
+            <img class="letter-signoff-art" src="images/snoopy-balloon.png" alt="Snoopy holding a heart-shaped balloon">
+          </div>
+        </article>
+      </div>
+      <button class="button button-outline" data-go="yes">← Back to your celebration</button>
     </section>
 
     <div class="spotify-player" aria-hidden="true">

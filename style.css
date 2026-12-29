@@ -449,6 +449,8 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
   line-height: 1;
 }
 
+.gift-illustration svg { display: block; width: 42px; height: 42px; }
+
 .gift-name { margin-bottom: 5px; font-family: "Playfair Display", Georgia, serif; font-size: 19px; }
 .gift-detail { color: var(--muted); font-size: 11px; }
 .gift-arrow { position: absolute; right: 18px; bottom: 17px; color: #9b5962; font-size: 16px; }
@@ -457,6 +459,7 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
 .detail-screen .section-heading { margin-bottom: 7px; }
 .detail-screen .section-heading h2 { margin-bottom: 0; font-size: clamp(34px, 4.4vw, 48px); }
 
+.album-stage { display: flex; width: min(100%, 620px); align-items: center; justify-content: center; }
 .album {
   display: flex;
   width: min(100%, 560px);
@@ -466,7 +469,9 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
 }
 
 .photo-frame {
-  width: min(100%, 345px);
+  position: relative;
+  width: min(100%, 320px);
+  min-width: 0;
   margin: 0;
   padding: 12px 12px 17px;
   transform: rotate(-1deg);
@@ -474,8 +479,27 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
   box-shadow: 0 8px 26px #64414620;
 }
 
-.photo-frame img { display: block; width: 100%; aspect-ratio: 1 / .86; object-fit: cover; }
+.photo-image-wrap { position: relative; }
+.photo-frame #album-image { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .photo-frame figcaption { padding-top: 12px; color: #795b5a; font-family: "Playfair Display", Georgia, serif; font-size: 14px; font-style: italic; }
+.photo-decorations { position: absolute; z-index: 2; inset: 0; overflow: visible; pointer-events: none; }
+.photo-decoration {
+  position: absolute;
+  display: block;
+  height: auto;
+  object-fit: contain;
+  transform: rotate(var(--sticker-tilt));
+  filter: drop-shadow(0 5px 5px #68404430);
+}
+.photo-decoration--small { width: 48px; }
+.photo-decoration--medium { width: 62px; }
+.photo-decoration--large { width: 76px; }
+.photo-decoration--top-left { top: -21px; left: -29px; }
+.photo-decoration--top-right { top: -24px; right: -25px; }
+.photo-decoration--middle-left { top: 43%; left: -31px; }
+.photo-decoration--middle-right { top: 55%; right: -29px; }
+.photo-decoration--bottom-left { bottom: -6px; left: 8px; }
+.photo-decoration--bottom-right { right: 8px; bottom: -6px; }
 
 .round-control {
   display: grid;
@@ -624,9 +648,15 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
 
 .ending-screen { text-align: center; }
 .ending-art { width: min(220px, 45vw); height: 200px; margin-bottom: 18px; overflow: hidden; border: 8px solid #fffaf3; border-radius: 50% 50% 43% 43%; box-shadow: 0 9px 28px #5e323d22; }
+.ending-art-portrait { height: min(250px, 52vw); }
 .ending-art img { width: 100%; height: 100%; object-fit: cover; }
+#yes .ending-art img { object-fit: contain; }
+#no .ending-art img { object-fit: contain; }
 .ending-screen h2 { font-size: clamp(38px, 5vw, 55px); }
 .ending-screen .supporting { margin: 0 auto 22px; }
+.ending-gifts-button { margin-top: 24px; }
+.new-year-letter-screen { max-height: min(740px, calc(100vh - 60px)); overflow-y: auto; justify-content: flex-start; }
+.new-year-letter-screen .letter-layout { margin-bottom: 16px; }
 
 .footer {
   position: absolute;
@@ -673,6 +703,16 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
   .round-control { width: 34px; height: 34px; }
   .photo-frame { padding: 8px 8px 13px; }
   .photo-frame figcaption { padding-top: 9px; font-size: 12px; }
+  .photo-decoration--small { width: 36px; }
+  .photo-decoration--medium { width: 44px; }
+  .photo-decoration--large { width: 52px; }
+  .photo-decoration--top-left { top: -12px; left: -10px; }
+  .photo-decoration--top-right { top: -13px; right: -10px; }
+  .photo-decoration--middle-left { left: -12px; }
+  .photo-decoration--middle-right { right: -12px; }
+  .photo-decoration--middle-right { top: 55%; }
+  .photo-decoration--bottom-left { bottom: -14px; left: 5px; }
+  .photo-decoration--bottom-right { right: 5px; bottom: -14px; }
   .player-card { padding: 25px 18px; }
   .letter-layout { width: min(100%, 520px); }
   .letter-heading { gap: 8px; margin-bottom: 8px; }
@@ -690,6 +730,7 @@ h1 em, h2 em { color: #bf6771; font-weight: 600; }
   .proposal-copy .supporting { margin: 0 auto; }
   .proposal-copy .actions { justify-content: center; gap: 9px; margin-top: 18px; }
   .ending-art { height: min(190px, 42vw); }
+  .ending-art-portrait { height: min(250px, 60vw); }
   .footer { bottom: 12px; font-size: 8px; }
 }
 
