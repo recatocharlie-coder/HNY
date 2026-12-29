@@ -50,17 +50,13 @@
         <p class="eyebrow">one last little tap</p>
         <h2 id="gate-title">A little love,<br><em>wrapped up for you.</em></h2>
         <p class="supporting">Four small things to start our new year with a smile.</p>
-        <button class="button button-dark" data-go="gifts">Untie the ribbon <span aria-hidden="true">↗</span></button>
       </div>
-      <button class="envelope" data-go="gifts" aria-label="Open your surprise">
-        <span class="envelope-ribbon" aria-hidden="true"></span>
-        <span class="envelope-bow" aria-hidden="true">
-          <span class="envelope-tail envelope-tail-left"></span>
-          <span class="envelope-tail envelope-tail-right"></span>
-        </span>
-        <span class="envelope-knot" aria-hidden="true"></span>
-        <span class="envelope-hint">tap to open</span>
-      </button>
+      <div class="envelope-wrap">
+        <button class="envelope" type="button" aria-label="Open your surprise" aria-describedby="envelope-hint">
+          <img src="images/design_7_transparent.png" alt="" aria-hidden="true">
+        </button>
+        <span class="envelope-hint" id="envelope-hint">tap to open</span>
+      </div>
     </section>
 
     <section id="gifts" class="screen gifts-screen" aria-labelledby="gifts-title" aria-hidden="true">
@@ -79,7 +75,7 @@
             </svg>
           </span>
           <span class="gift-name">Little moments</span>
-          <span class="gift-detail">a Loopy photo album</span>
+          <span class="gift-detail">Our photo album</span>
           <span class="gift-arrow" aria-hidden="true">↗</span>
         </button>
         <button class="gift-card gift-music" data-go="music">
@@ -216,7 +212,6 @@
     </section>
 
     <section id="new-letter" class="screen detail-screen letter-screen new-year-letter-screen" aria-labelledby="new-letter-title" aria-hidden="true">
-      <p class="eyebrow">a little wish for your new year</p>
       <div class="letter-layout">
         <article class="letter-paper">
           <div class="letter-heading">

@@ -1,5 +1,7 @@
 const screens = [...document.querySelectorAll(".screen")];
 const progress = document.querySelector("#progress");
+const envelope = document.querySelector(".envelope");
+const envelopeHint = document.querySelector("#envelope-hint");
 const spotifyPlayer = document.querySelector("#spotify-player");
 const spotifyPlayerShell = spotifyPlayer.parentElement;
 const recordToggle = document.querySelector("#record-toggle");
@@ -90,6 +92,13 @@ document.addEventListener("click", (event) => {
   if (navigationButton) showScreen(navigationButton.dataset.go);
 });
 
+envelope.addEventListener("click", () => {
+  envelope.disabled = true;
+  envelope.classList.add("is-opening");
+  envelopeHint.textContent = "Opening your surprise...";
+  window.setTimeout(() => showScreen("gifts"), 650);
+});
+
 const photos = [
   { src: "images/memory-01.jpeg", alt: "A photo booth strip of us making playful poses", caption: "First photobooth together." },
   { src: "images/memory-02.jpeg", alt: "The two of us walking through a shop together", caption: "Random gala" },
@@ -103,6 +112,10 @@ const photos = [
   { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "You look so cute here" },
   { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "Keeping this little memory close." },
   { src: "images/memory-12.jpeg", alt: "Another outdoor photo together", caption: "One of my favorite." },
+  { src: "images/memory-13.jpeg", alt: "The two of us sitting close together at a table on a night out", caption: "Just me taking care of you" },
+  { src: "images/memory-14.jpeg", alt: "The two of us looking up at a brightly lit Christmas tree", caption: "December with you" },
+  { src: "images/memory-15.jpeg", alt: "The two of us walking under a purple umbrella on a rainy day", caption: "You are safe with me" },
+  { src: "images/memory-16.jpeg", alt: "The two of us leaning close together while working at laptops", caption: "Clingy mo dito bff" },
 ];
 let photoOrder = [...photos];
 let photoIndex = 0;
