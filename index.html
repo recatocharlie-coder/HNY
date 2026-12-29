@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e88d91">
+  <meta name="description" content="A little New Year surprise, made just for you.">
+  <title>A little New Year surprise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="experience" aria-live="polite">
+    <div class="topline"><span class="sparkle" aria-hidden="true">✳</span> A LITTLE NEW YEAR'S SURPRISE <span class="sparkle" aria-hidden="true">✳</span></div>
+    <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+    <section id="start" class="screen gingham active" aria-labelledby="start-title">
+      <div class="intro-copy">
+        <p class="eyebrow">psst... I made this for you</p>
+        <h1 id="start-title">Loopy has a<br><em>surprise</em></h1>
+        <p class="supporting">A tiny end-of-year treat from me to you.</p>
+        <div class="actions">
+          <button class="button button-dark" data-go="gate">Open your gift <span aria-hidden="true">↗</span></button>
+          <button class="text-button" data-go="resist">I'm not curious...</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <span class="sticker" aria-hidden="true">Hello Ky!<br>♡</span>
+        <img src="images/loopy-hi.png" alt="Loopy saying hi with a big, surprised smile" class="hero-bear">
+        <span class="art-caption">your tiny<br>hype bear</span>
+      </div>
+      <span class="corner-note" aria-hidden="true">made with love, just for you</span>
+    </section>
+
+    <section id="resist" class="screen gingham" aria-labelledby="resist-title" aria-hidden="true">
+      <div class="intro-copy">
+        <p class="eyebrow">oh, really?</p>
+        <h2 id="resist-title">Can you resist<br><em>that face?</em></h2>
+        <button class="button button-dark" data-go="gate">Okay, okay—open it <span aria-hidden="true">♡</span></button>
+      </div>
+      <div class="hero-art">
+        <img src="images/loopy-resist.png" alt="Loopy crying with blue tears" class="hero-bear photo-bear">
+      </div>
+    </section>
+
+    <section id="gate" class="screen gate" aria-labelledby="gate-title" aria-hidden="true">
+      <div class="gate-copy">
+        <p class="eyebrow">one last little tap</p>
+        <h2 id="gate-title">A little love,<br><em>wrapped up for you.</em></h2>
+        <p class="supporting">Four small things to start our new year with a smile.</p>
+        <button class="button button-dark" data-go="gifts">Untie the ribbon <span aria-hidden="true">↗</span></button>
+      </div>
+      <button class="envelope" data-go="gifts" aria-label="Open your surprise">
+        <span class="envelope-ribbon" aria-hidden="true"></span>
+        <span class="envelope-bow" aria-hidden="true">
+          <span class="envelope-tail envelope-tail-left"></span>
+          <span class="envelope-tail envelope-tail-right"></span>
+        </span>
+        <span class="envelope-knot" aria-hidden="true"></span>
+        <span class="envelope-hint">tap to open</span>
+      </button>
+    </section>
+
+    <section id="gifts" class="screen gifts-screen" aria-labelledby="gifts-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">a little gift for you</p>
+        <h2 id="gifts-title">Pick your <em>favorite</em></h2>
+        <p class="supporting">Go on—open any one. (Or all of them.)</p>
+      </div>
+      <div class="gift-grid">
+        <button class="gift-card gift-photo" data-go="photos">
+          <span class="gift-illustration" aria-hidden="true">▧</span>
+          <span class="gift-name">Little moments</span>
+          <span class="gift-detail">a Loopy photo album</span>
+          <span class="gift-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="gift-card gift-music" data-go="music">
+          <span class="gift-illustration" aria-hidden="true">♫</span>
+          <span class="gift-name">A little music</span>
+          <span class="gift-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="gift-card gift-letter" data-go="letter">
+          <span class="gift-illustration" aria-hidden="true">✉</span>
+          <span class="gift-name">A little note</span>
+          <span class="gift-detail">something from my heart</span>
+          <span class="gift-arrow" aria-hidden="true">↗</span>
+        </button>
+        <button class="gift-card gift-question" data-go="ask">
+          <span class="gift-illustration" aria-hidden="true">♡</span>
+          <span class="gift-name">One question</span>
+          <span class="gift-detail">for our year ahead</span>
+          <span class="gift-arrow" aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </section>
+
+    <section id="photos" class="screen detail-screen" aria-labelledby="photos-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">the tiniest album</p>
+        <h2 id="photos-title">Loopy's little <em>moments</em></h2>
+      </div>
+      <div class="album">
+        <button class="round-control" id="photo-prev" aria-label="Previous photo">←</button>
+        <figure class="photo-frame">
+          <img id="album-image" src="images/loopy-girl.jpg" alt="Loopy with a pink bow">
+          <figcaption id="album-caption">A little bow, a big mood.</figcaption>
+        </figure>
+        <button class="round-control" id="photo-next" aria-label="Next photo">→</button>
+      </div>
+      <p class="photo-count" id="photo-count">01 / 03</p>
+      <button class="button button-outline" data-go="gifts">← Back to your gifts</button>
+    </section>
+
+    <section id="music" class="screen detail-screen" aria-labelledby="music-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">a little song, just for you</p>
+        <h2 id="music-title">A little music</h2>
+      </div>
+      <div class="player-card music-card">
+        <button class="record-button" id="record-toggle" type="button" aria-label="Play music" aria-pressed="false">
+          <span class="record" id="record" aria-hidden="true"><img src="images/snoopy-sticker.png" alt=""></span>
+        </button>
+        <p class="music-instruction">Click snoopy to play the music.</p>
+        <p class="visually-hidden" id="music-status" role="status" aria-live="polite"></p>
+      </div>
+      <button class="button button-outline" data-go="gifts">← Back to your gifts</button>
+    </section>
+
+    <section id="letter" class="screen detail-screen letter-screen" aria-labelledby="letter-title" aria-hidden="true">
+      <p class="eyebrow">open when you need a little love</p>
+      <div class="letter-layout">
+        <article class="letter-paper">
+          <div class="letter-heading">
+            <div class="letter-heading-copy">
+              <h2 id="letter-title">Happy New Year,<br><em>Ky!</em></h2>
+            </div>
+            <div class="letter-art">
+              <img src="images/loopy-note-smile.png" alt="Loopy smiling">
+            </div>
+          </div>
+          <p class="letter-salutation">Hello, bb, baby, love, mahal, Ky!</p>
+          <p><strong>Firstly,</strong> I want to say thank you for coming into my life. Thank you for actually making me smile, for being always there for me, for always understanding me, for being patient with me, for not leaving me behind and for caring me. Sorry na if I can be annoying sometimes HAHAHA I want. Thank you as well for being my comfort person, even though I may not be that expressive. Without realizing it, you've supported me through some difficult moments. You've supported me through my rants and hardships without disparaging my emotions. I know I don't always say it enough, but I notice all the things you do, and I appreciate every single one of them. I appreciate all of your love and support. I could whine to you about anything, even corny pa, and you would never judge me.</p>
+          <p><strong>Secondly,</strong> I love how you make me feel. Like titignan lang kita, and I can feel as if peace instantly revolves around me na. The way you handle things feels like the softest and most genuine thing ever, no matter the rush, or panic. Even your smile makes me feel so safe and secure. I don't even have the words to describe how I feel when I'm around you. I hope you don't hesitate to call me when things feels too heavy and hard, you can always come to me, Ky. You are someone i will always make time for. No matter how busy life gets. I will always show up for you, because you are that important to me.</p>
+          <p><strong>Thirdly,</strong> I'm proud of you. For winning silent battles that no one knows about, for choosing to keep going even when everything feels heavy. I'm proud of you for being strong when all you wanted to do was to be weak, cry, and be babied. I'm proud of you for smiling through pain, for being kind even if the world isn't, and for doing your best even no one notices (I do). I'm proud of you for being a good person, for doing a good job, and for not giving up. I'm so proud of you, Ky!!</p>
+          <p><strong>Lastly,</strong> I just want to remind you that you are worth it, enough, special, and you deserve to be genuinely loved. I hope you never forget how beautiful, kind, pretty, cute, and special you are to me. You deserve the world, and I'll always do my best to make you smile. As long as i'm here, i hope you never have to question wether someone genuinely cares about you. You'll always have a special place in my heart. I want to make more memories with you, share more laughs, overcome every challenge together, and keep building something beautiful with you.</p>
+          <p>Happy New Year, Ky!!! I'm Happy to be going into 2027 with you!!💜💗💙</p>
+          <div class="letter-signoff">
+            <p class="signature">-rai</p>
+            <img class="letter-signoff-art" src="images/loopy-note-rose.png" alt="Loopy holding a red flower">
+          </div>
+        </article>
+      </div>
+      <button class="button button-outline" data-go="gifts">← Back to your gifts</button>
+    </section>
+
+    <section id="ask" class="screen proposal-screen" aria-labelledby="ask-title" aria-hidden="true">
+      <div class="proposal-art">
+        <img src="images/loopy-heart.png" alt="Loopy offering a heart" class="proposal-bear">
+      </div>
+      <div class="proposal-copy">
+        <p class="eyebrow">one tiny question...</p>
+        <h2 id="ask-title">Will you welcome<br><em>2027 with me?</em></h2>
+        <p class="supporting">New year, same favorite person?</p>
+        <div class="actions">
+          <button class="button button-dark" data-go="yes">Yes, always <span aria-hidden="true">♡</span></button>
+          <button class="button button-outline" data-go="no">Hmm, let me think</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="yes" class="screen ending-screen" aria-labelledby="yes-title" aria-hidden="true">
+      <div class="ending-art"><img src="images/loopy-cheer.jpg" alt="Loopy celebrating with a big smile"></div>
+      <p class="eyebrow">best answer ever</p>
+      <h2 id="yes-title">Yay! Here's to<br><em>another year together.</em></h2>
+      <p class="supporting">May 2027 bring us a hundred little reasons to smile.</p>
+      <button class="button button-dark" data-go="gifts">One more look at your gifts <span aria-hidden="true">♡</span></button>
+    </section>
+
+    <section id="no" class="screen ending-screen" aria-labelledby="no-title" aria-hidden="true">
+      <div class="ending-art"><img src="images/loopy-surprised.jpg" alt="Loopy is surprised by that answer"></div>
+      <p class="eyebrow">loopy says...</p>
+      <h2 id="no-title">No worries.<br><em>Think it over?</em></h2>
+      <p class="supporting">A new year is better with you in it. No pressure, just lots of love.</p>
+      <button class="button button-dark" data-go="ask">Okay, my answer is yes <span aria-hidden="true">♡</span></button>
+    </section>
+
+    <div class="spotify-player" aria-hidden="true">
+      <div id="spotify-player"></div>
+    </div>
+
+    <footer class="footer"><span aria-hidden="true">♡</span> made for you, with all my love <span aria-hidden="true">♡</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
