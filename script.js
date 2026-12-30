@@ -7,7 +7,7 @@ const spotifyPlayerShell = spotifyPlayer.parentElement;
 const recordToggle = document.querySelector("#record-toggle");
 const record = document.querySelector("#record");
 const musicStatus = document.querySelector("#music-status");
-const spotifyTrackUri = "spotify:track:2LlOeW5rVcvl3QcPNPcDus";
+const spotifyTrackUri = "spotify:track:0uExoVSY1lgjiAhvtYwmMV";
 const screenOrder = ["start", "resist", "gate", "gifts", "photos", "music", "letter", "ask", "yes", "no", "new-letter"];
 let spotifyApiPromise;
 let spotifyControllerPromise;
