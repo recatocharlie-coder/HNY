@@ -110,7 +110,7 @@ const photos = [
   { src: "images/memory-08.jpeg", alt: "The two of us together in red tops in a field", caption: "You look so pretty here, Ky" },
   { src: "images/memory-09.jpeg", alt: "A playful outdoor selfie together", caption: "Our silly selfie." },
   { src: "images/memory-10.jpeg", alt: "A close-up selfie together outdoors", caption: "You look so cute here" },
-  { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "Keeping this little memory close." },
+  { src: "images/memory-11.jpeg", alt: "The two of us smiling together outdoors", caption: "Keeping this little memory close" },
   { src: "images/memory-12.jpeg", alt: "Another outdoor photo together", caption: "One of my favorite." },
   { src: "images/memory-13.jpeg", alt: "The two of us sitting close together at a table on a night out", caption: "I'll take care of you" },
   { src: "images/memory-14.jpeg", alt: "The two of us standing in front of a brightly lit Christmas tree", caption: "December with you" },
